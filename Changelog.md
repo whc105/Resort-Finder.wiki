@@ -1,4 +1,4 @@
-Development version
+Development Version
 
 8/31/2018
 * Added scrollbar to sidebar
