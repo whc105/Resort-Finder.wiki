@@ -1,4 +1,5 @@
 Development version
+
 8/31/2018
 * Added scrollbar to sidebar
 * Added X to modal
