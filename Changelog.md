@@ -5,6 +5,7 @@ Development Version
 * Added X to modal
 * Added a location label for the navbar
 * Removed arrow for resort item
+* Added Yelp Images
 
 8/30/2018
 * Added marker to Google Maps.
