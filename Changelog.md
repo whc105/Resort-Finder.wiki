@@ -1,3 +1,9 @@
+Development version
+8/31/2018
+* Added scrollbar to sidebar
+* Added X to modal
+* Added a location label for the navbar
+* Removed arrow for resort item
 
 8/30/2018
 * Added marker to Google Maps.
